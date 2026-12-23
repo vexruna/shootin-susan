@@ -1,4 +1,4 @@
-![Susan](assets/susan_paley.png)
+![Susan](assets/Susan_Paley.png)
 # Shootin' Susan
 
 This is a project I made from before I knew how to make 3D models in Blender and got suggested to use Susan Paley vases as textures and theme the game around for a joke.

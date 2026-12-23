@@ -15,7 +15,10 @@
               "state": {
                 "file": "README.md",
                 "mode": "preview",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "README"
@@ -190,6 +193,9 @@
   },
   "active": "d1f47a1bad1ba592",
   "lastOpenFiles": [
+    "Untitled.base",
+    "README.md",
+    "icon.svg",
     "screenshots/game.png",
     "screenshots/menu.png",
     "screenshots/vase.png",
@@ -198,7 +204,6 @@
     "screenshots/screenshot_2026-12-23_15-03-52.png",
     "screenshots/screenshot_2026-12-23_15-05-17.png",
     "screenshots/screenshot_2026-12-23_15-05-26.png",
-    "screenshots",
-    "Untitled.base"
+    "screenshots"
   ]
 }
