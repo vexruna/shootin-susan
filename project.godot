@@ -13,11 +13,11 @@ config_version=5
 config/name="Shootin' Susan"
 config/description="Shoot the vases!"
 config/version="0.1"
+config/tags=PackedStringArray("joke", "placeholders")
 run/main_scene="uid://bx27qda21drg6"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 boot_splash/bg_color=Color(0.038397163, 0.038397174, 0.038397145, 1)
 config/icon="uid://v7h8amk343a1"
-config/tags=PackedStringArray("joke", "placeholders")
 
 [display]
 
