@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cav06ogj0opev"]
+
+[ext_resource type="Script" uid="uid://dbi26wngojpgc" path="res://resources/scripts/ammo_drop.gd" id="1_74gpt"]
+
+[node name="Ammo Drop" type="Node3D" unique_id=1761285696]
+script = ExtResource("1_74gpt")

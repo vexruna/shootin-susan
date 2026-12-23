@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://bx27qda21drg6"]
 
-[ext_resource type="Script" uid="uid://ddj1fg80ogbcw" path="res://main_menu.gd" id="1_06t4h"]
-[ext_resource type="PackedScene" uid="uid://b6we1rr0vfwnj" path="res://world.tscn" id="1_jix8l"]
-[ext_resource type="PackedScene" uid="uid://c3i8bg7neeq8d" path="res://vase.tscn" id="3_glbon"]
-[ext_resource type="Script" uid="uid://cekd60s57srwb" path="res://orbit_pivot.gd" id="4_nlkkf"]
+[ext_resource type="Script" uid="uid://ddj1fg80ogbcw" path="res://resources/scripts/main_menu.gd" id="1_06t4h"]
+[ext_resource type="PackedScene" uid="uid://b6we1rr0vfwnj" path="res://resources/scenes/world.tscn" id="1_jix8l"]
+[ext_resource type="PackedScene" uid="uid://c3i8bg7neeq8d" path="res://resources/scenes/vase.tscn" id="3_glbon"]
+[ext_resource type="Script" uid="uid://cekd60s57srwb" path="res://resources/scripts/orbit_pivot.gd" id="4_nlkkf"]
 
 [node name="Main Menu" type="Node3D" unique_id=2019503831]
 

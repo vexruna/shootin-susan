@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dnusgo483pi2y"]
 
-[ext_resource type="Script" uid="uid://dnm0fx31uh8b4" path="res://tracer.gd" id="1_yt2qg"]
+[ext_resource type="Script" uid="uid://dnm0fx31uh8b4" path="res://resources/scripts/tracer.gd" id="1_yt2qg"]
 [ext_resource type="Texture2D" uid="uid://b1ckq2i3r4wpa" path="res://assets/circle.svg" id="2_hhrec"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hhrec"]

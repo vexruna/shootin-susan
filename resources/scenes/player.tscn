@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://dmbnwlui47mj5"]
 
-[ext_resource type="Script" uid="uid://bh0383d02yi1e" path="res://player.gd" id="1_4flbx"]
-[ext_resource type="PackedScene" uid="uid://dlhnxgtwvfnl3" path="res://gun.tscn" id="2_onrkg"]
-[ext_resource type="PackedScene" uid="uid://56acm1lvmt3g" path="res://ui.tscn" id="3_i3pqv"]
+[ext_resource type="Script" uid="uid://bh0383d02yi1e" path="res://resources/scripts/player.gd" id="1_4flbx"]
+[ext_resource type="PackedScene" uid="uid://dlhnxgtwvfnl3" path="res://resources/scenes/gun.tscn" id="2_onrkg"]
+[ext_resource type="PackedScene" uid="uid://56acm1lvmt3g" path="res://resources/scenes/ui.tscn" id="3_i3pqv"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_1nm8r"]
 size = Vector3(0.6, 2, 0.6)

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b6we1rr0vfwnj"]
 
-[ext_resource type="Environment" uid="uid://dtdju5wf7ovo8" path="res://wenv.tres" id="1_f3sb7"]
+[ext_resource type="Environment" uid="uid://dtdju5wf7ovo8" path="res://resources/wenv.tres" id="1_f3sb7"]
 
 [sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_1nm8r"]
 

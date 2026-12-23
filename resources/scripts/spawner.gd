@@ -1,6 +1,6 @@
 extends Node3D
-var vase = preload("res://vase.tscn")
-var ammo_drop = preload("res://ammo_drop.tscn")
+var vase = preload("res://resources/scenes/vase.tscn")
+var ammo_drop = preload("res://resources/scenes/ammo_drop.tscn")
 @export var set_spawn : spawn_object
 
 enum spawn_object

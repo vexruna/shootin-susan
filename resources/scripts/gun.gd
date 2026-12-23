@@ -1,5 +1,5 @@
 extends StaticBody3D
-var tracer = preload("res://tracer.tscn")
+var tracer = preload("res://resources/scenes/tracer.tscn")
 var sfx_emptyclick = preload("res://assets/empty-click.tres")
 var sfx_pistolfire = preload("res://assets/pistol-fire.tres")
 var sfx_reloadstart = preload("res://assets/reload-start.wav")

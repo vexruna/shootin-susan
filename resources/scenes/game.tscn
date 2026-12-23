@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://dg4pdhv5qycjq"]
 
-[ext_resource type="PackedScene" uid="uid://b6we1rr0vfwnj" path="res://world.tscn" id="1_feb5d"]
-[ext_resource type="PackedScene" uid="uid://lpx1s5cjt7n1" path="res://spawner.tscn" id="2_e2o6t"]
-[ext_resource type="PackedScene" uid="uid://dmbnwlui47mj5" path="res://player.tscn" id="2_feb5d"]
+[ext_resource type="PackedScene" uid="uid://b6we1rr0vfwnj" path="res://resources/scenes/world.tscn" id="1_feb5d"]
+[ext_resource type="PackedScene" uid="uid://lpx1s5cjt7n1" path="res://resources/scenes/spawner.tscn" id="2_e2o6t"]
+[ext_resource type="PackedScene" uid="uid://dmbnwlui47mj5" path="res://resources/scenes/player.tscn" id="2_feb5d"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_1nm8r"]
 size = Vector3(15, 3, 1)

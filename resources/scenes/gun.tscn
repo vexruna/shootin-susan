@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://dlhnxgtwvfnl3"]
 
-[ext_resource type="Script" uid="uid://cvlltvp003xol" path="res://gun.gd" id="1_vk1bi"]
+[ext_resource type="Script" uid="uid://cvlltvp003xol" path="res://resources/scripts/gun.gd" id="1_vk1bi"]
 [ext_resource type="Texture2D" uid="uid://b1ckq2i3r4wpa" path="res://assets/circle.svg" id="2_kw0bs"]
 [ext_resource type="AudioStream" uid="uid://730c2mgbnakl" path="res://assets/pistol-fire.tres" id="3_8iju2"]
 [ext_resource type="AudioStream" uid="uid://c1tkpksnb66mn" path="res://assets/empty-click.tres" id="3_kw0bs"]
-[ext_resource type="PackedScene" uid="uid://cli8bvkl11lqw" path="res://pistol_mag.tscn" id="5_7vd5q"]
+[ext_resource type="PackedScene" uid="uid://cli8bvkl11lqw" path="res://resources/scenes/pistol_mag.tscn" id="5_7vd5q"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_easxq"]
 albedo_color = Color(0.06879827, 0.06879828, 0.06879828, 1)
